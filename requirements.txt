@@ -1,0 +1,5 @@
+openai
+lngchain
+streamlit
+python-dotenv
+pyPDF2
